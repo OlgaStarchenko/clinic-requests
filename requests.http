@@ -1,0 +1,8 @@
+POST http://localhost:5000/api/requests
+Content-Type: application/json
+
+{
+  "name": "Иван Иванов",
+  "phone": "+79991234567",
+  "problem": "Болит зуб"
+}
