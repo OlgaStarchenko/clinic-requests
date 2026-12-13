@@ -8,6 +8,9 @@ const app = express();
 
 app.use(cors());
 app.use(express.json());
+const requestRoutes = require("./routes/requestRoutes");
+
+app.use("/api/requests", requestRoutes);
 
 const PORT = process.env.PORT || 5000;
 
