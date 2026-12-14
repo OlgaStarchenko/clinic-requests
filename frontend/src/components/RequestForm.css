@@ -45,3 +45,9 @@
 .form button:hover {
 	background-color: #555;
 }
+.success__message {
+	margin-top: 20px;
+	color: #2e7d32;
+	font-size: 16px;
+	text-align: center;
+}
