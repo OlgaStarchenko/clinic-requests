@@ -1,3 +1,5 @@
+import "./RequestForm.css";
+
 export function RequestForm() {
 	return (
 		<div className="form__container">
