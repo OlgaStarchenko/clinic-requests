@@ -16,6 +16,14 @@
 	background-color: #fff;
 }
 
+.title {
+	margin: 0 0 30px;
+	font-size: 28px;
+	font-weight: 600;
+	text-align: center;
+	color: #222;
+}
+
 .form input,
 .form textarea {
 	width: 100%;

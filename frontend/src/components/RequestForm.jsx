@@ -48,6 +48,7 @@ export function RequestForm() {
 	return (
 		<div className="form__container">
 			<form className="form" onSubmit={handleSubmit}>
+				<h1 className="title">Запись к врачу</h1>
 				<input
 					type="text"
 					placeholder="ФИО"
